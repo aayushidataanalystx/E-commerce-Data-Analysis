@@ -2,7 +2,16 @@
 
 End-to-end analysis of the **Olist Brazilian E-Commerce dataset**: data queried in **PostgreSQL** and presented in an interactive **Power BI** dashboard covering sales, delivery, customers, products and reviews.
 
-![Dashboard Preview](images/dashboard.png)
+## 📊 Dashboard Preview
+
+### Sales Overview
+![Sales Overview](Screenshots/Sales_Overview.png)
+
+### Order & Delivery Analysis
+![Order Delivery Analysis](Screenshots/Order_Delivery_Analysis.png)
+
+### Customer & Product Analysis
+![Customer Product Analysis](Screenshots/Customer_Product_Analysis.png)
 
 ## 📊 Dataset
 [Olist Brazilian E-Commerce (Kaggle)](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) · 99,441 orders · Sep 2016 – Oct 2018 · Currency: R$
@@ -97,4 +106,4 @@ CALCULATE(DISTINCTCOUNT(olist_orders_dataset[order_id]),
 ```
 
 ## 👩‍💻 Author
-**Aayushi** · [GitHub](https://github.com/your-username) · [LinkedIn](https://www.linkedin.com/in/your-profile)
+**Aayushi** · [GitHub](https:/aayushidataanalystx) · [LinkedIn](https://www.linkedin.com/in/your-profile)
