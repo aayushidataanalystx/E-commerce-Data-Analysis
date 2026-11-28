@@ -105,5 +105,3 @@ CALCULATE(DISTINCTCOUNT(olist_orders_dataset[order_id]),
 └── README.md
 ```
 
-## 👩‍💻 Author
-**Aayushi** · [GitHub](https:/aayushidataanalystx) · [LinkedIn](https://www.linkedin.com/in/your-profile)
